@@ -1,6 +1,6 @@
 # Short Name
 
-Visual Recognition for Anki  Cozmo with TensorFlow
+Visual Recognition for Anki Cozmo with TensorFlow
 
 # Short Description
 
@@ -24,11 +24,11 @@ https://github.com/IBM/visual-recognition-for-cozmo-with-tensorflow/
 
 # Demo
 
-http://visual-recognition-tensorflow.mybluemix.net/
+http://visual-recognition-for-cozmo-with-tensorflow.mybluemix.net/
 
 # Video
 
-* https://www.youtube.com/watch?v=tgnXthkbT9o
+* https://www.youtube.com/watch?v=YhxItqxtfpU
 
 # Overview
 
