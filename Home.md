@@ -4,7 +4,7 @@ Visual Recognition for Anki Cozmo with TensorFlow
 
 # Short Description
 
-This pattern describes how to recognize different flower types via an extended MobileNet TensorFlow model. The predictions are executed by TensorFlow running in an OpenWhisk function. The training is done on Kubernetes on the IBM Cloud.
+This pattern details how to get an Anki Cozmo robot to recognize different toys (deer, dragon, dino). The sample application uses an extended MobileNet model, and predictions against that model are executed by TensorFlow running in an OpenWhisk function. The training is done on Kubernetes on the IBM Cloud.
 
 # Offering Type
 
@@ -12,7 +12,7 @@ Cloud
 
 # Introduction
 
-This pattern describes how to recognize different flower types via an extended MobileNet TensorFlow model. The predictions are executed by TensorFlow running in an OpenWhisk function. The training is done on Kubernetes on the IBM Cloud.
+This pattern details how to get an Anki Cozmo robot to recognize different toys (deer, dragon, dino). The sample application uses an extended MobileNet model, and predictions against that model are executed by TensorFlow running in an OpenWhisk function. The training is done on Kubernetes on the IBM Cloud.
 
 # Author
 
@@ -32,7 +32,7 @@ http://visual-recognition-for-cozmo-with-tensorflow.mybluemix.net/
 
 # Overview
 
-This project contains a sample application which uses an extended MobileNet TensorFlow model to recognize different flower types. The predictions are executed by TensorFlow running in an OpenWhisk function.
+This project contains a sample application which uses an extended MobileNet TensorFlow model to aid an Ansi Cozmo robot in recognizing different toys. The predictions are executed by TensorFlow running in an OpenWhisk function.
 
 This project is an extension of the TensorFlow tutorial TensorFlow for Poets which describes how to retrain MobileNet's final layer of a neural network for new categories.
 
