@@ -72,7 +72,7 @@ When the reader has completed this journey, they will understand how to:
 
 ## Blog Title
 
-Sample Application how to use TensorFlow in OpenWhisk
+Visual Recognition for Anki Cozmo with TensorFlow (was: Sample Application how to use TensorFlow in OpenWhisk)
 
 ## Blog Author
 
