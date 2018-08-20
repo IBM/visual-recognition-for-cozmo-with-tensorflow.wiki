@@ -80,7 +80,8 @@ Niklas Heidloff
 
 ## Blog Content
 
-http://heidloff.net/article/visual-recognition-tensorflow
+http://heidloff.net/article/visual-recognition-for-cozmo-with-tensorflow
+(was http://heidloff.net/article/visual-recognition-tensorflow)
 
 # Links
 
